@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mentions légales – L'Envol du Papillon Bleu (Thanadoula)</title>
+    <meta
+      name="description"
+      content="Mentions légales du site L'Envol du Papillon Bleu – Emmanuelle Fauvel, Thanadoula à Beauvais (60)."
+    />
+    <meta name="robots" content="index, follow" />
+    <link
+      rel="canonical"
+      href="https://lenvoldupapillonbleu.fr/mentions-legales.html"
+    />
+    <meta name="theme-color" content="#6B2D3E" />
+    <style>
+      :root {
+        --color-primary: #6b2d3e;
+        --color-primary-light: #8a3f54;
+        --color-secondary: #7aa5d2;
+        --color-bg: #fdfbf7;
+        --color-bg-alt: #f6f2ea;
+        --color-text: #2c2c2c;
+        --color-text-soft: #4a4a4a;
+        --radius: 8px;
+        --shadow-card: 0 2px 8px rgba(44, 44, 44, 0.06);
+        --font-base: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        --font-title: Georgia, "Times New Roman", serif;
+        --container: 1140px;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: var(--font-base);
+        font-size: 1rem;
+        line-height: 1.6;
+        color: var(--color-text);
+        background: var(--color-bg);
+        -webkit-font-smoothing: antialiased;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+      a {
+        color: var(--color-primary);
+        text-decoration: underline;
+      }
+      a:hover {
+        color: var(--color-primary-light);
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-title);
+        color: var(--color-primary);
+        line-height: 1.25;
+      }
+      .container {
+        max-width: var(--container);
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      :focus-visible {
+        outline: 3px solid var(--color-secondary);
+        outline-offset: 2px;
+        border-radius: 4px;
+      }
+      .skip-link {
+        position: absolute;
+        left: -999px;
+        top: 0;
+        background: var(--color-primary);
+        color: #fff;
+        padding: 10px 16px;
+        z-index: 1000;
+        border-radius: 0 0 var(--radius) 0;
+      }
+      .skip-link:focus {
+        left: 0;
+      }
+
+      /* HEADER */
+      .site-header {
+        background: var(--color-bg);
+        border-bottom: 1px solid rgba(122, 165, 210, 0.35);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 20px;
+        gap: 16px;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+      }
+      .logo svg {
+        width: 48px;
+        height: 48px;
+        flex-shrink: 0;
+      }
+      .logo-text {
+        font-family: var(--font-title);
+        font-weight: 700;
+        color: var(--color-primary);
+        font-size: 1.05rem;
+      }
+      .header-tel {
+        font-weight: 600;
+        text-decoration: none;
+        color: var(--color-primary);
+        white-space: nowrap;
+      }
+      .header-tel:hover {
+        text-decoration: underline;
+      }
+
+      /* PAGES LÉGALES */
+      .legal-page {
+        padding: 48px 0 64px;
+        background: var(--color-bg);
+      }
+      .legal-container {
+        max-width: 860px;
+      }
+      .breadcrumb {
+        font-size: 0.9rem;
+        color: var(--color-text-soft);
+        margin-bottom: 24px;
+      }
+      .breadcrumb a {
+        color: var(--color-primary);
+      }
+      .legal-page h1 {
+        font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+        margin-bottom: 8px;
+      }
+      .legal-updated {
+        font-size: 0.88rem;
+        color: var(--color-text-soft);
+        margin-bottom: 40px;
+        font-style: italic;
+      }
+      .legal-page section {
+        padding: 0 0 32px;
+      }
+      .legal-page h2 {
+        font-size: 1.3rem;
+        margin-bottom: 12px;
+        padding-bottom: 6px;
+        border-bottom: 1px solid rgba(122, 165, 210, 0.4);
+      }
+      .legal-page p {
+        margin-bottom: 12px;
+        color: var(--color-text);
+      }
+      .legal-page ul {
+        margin: 0 0 16px 1.2em;
+        color: var(--color-text);
+      }
+      .legal-page li {
+        margin-bottom: 6px;
+      }
+      .legal-note {
+        font-size: 0.88rem;
+        color: var(--color-text-soft);
+        background: rgba(122, 165, 210, 0.08);
+        border-left: 3px solid var(--color-secondary);
+        padding: 10px 14px;
+        border-radius: 0 var(--radius) var(--radius) 0;
+      }
+      .legal-back {
+        margin-top: 40px;
+        padding-top: 24px;
+        border-top: 1px solid rgba(122, 165, 210, 0.4);
+        font-weight: 600;
+      }
+
+      /* FOOTER */
+      .site-footer {
+        background: var(--color-primary);
+        color: var(--color-bg);
+        padding: 48px 0 32px;
+        font-size: 0.9rem;
+      }
+      .footer-inner {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+      }
+      .footer-col h3 {
+        color: var(--color-bg);
+        font-size: 1.05rem;
+        margin-bottom: 12px;
+      }
+      .footer-col p {
+        margin-bottom: 8px;
+        color: #f2e9dd;
+      }
+      .footer-col a {
+        color: var(--color-bg);
+      }
+      .copyright {
+        margin-top: 16px;
+        font-size: 0.82rem;
+      }
+
+      @media (max-width: 900px) {
+        .footer-inner {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (max-width: 768px) {
+        .header-tel span {
+          display: none;
+        }
+        .logo-text {
+          font-size: 0.95rem;
+        }
+        .legal-page {
+          padding: 32px 0 48px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+          animation: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a
+          href="index.html"
+          class="logo"
+          aria-label="L'Envol du Papillon Bleu – Accueil"
+        >
+          <svg
+            viewBox="0 0 64 64"
+            role="img"
+            aria-label="Logo L'Envol du Papillon Bleu"
+          >
+            <circle
+              cx="32"
+              cy="32"
+              r="31"
+              fill="#FDFBF7"
+              stroke="#7AA5D2"
+              stroke-width="2"
+            />
+            <path
+              d="M32 46 C18 44 12 36 14 28 C16 20 26 18 32 24 C38 18 48 20 50 28 C52 36 46 44 32 46 Z"
+              fill="#7AA5D2"
+              opacity=".85"
+            />
+            <path
+              d="M32 46 C24 44 18 38 20 30 C22 24 28 24 32 28 C36 24 42 24 44 30 C46 38 40 44 32 46 Z"
+              fill="#6B2D3E"
+              opacity=".9"
+            />
+            <path
+              d="M32 24 L30 10 M32 24 L34 10"
+              stroke="#6B2D3E"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+            <circle cx="30" cy="10" r="1.5" fill="#6B2D3E" />
+            <circle cx="34" cy="10" r="1.5" fill="#6B2D3E" />
+          </svg>
+          <span class="logo-text">L'Envol du Papillon Bleu</span>
+        </a>
+        <a
+          class="header-tel"
+          href="tel:+33667838679"
+          aria-label="Appeler le 06 67 83 86 79"
+        >
+          <span aria-hidden="true">📞</span> +33 (0)6 67 83 86 79
+        </a>
+      </div>
+    </header>
+
+    <main id="main" class="legal-page">
+      <div class="container legal-container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb">
+          <a href="index.html">Accueil</a> ›
+          <span aria-current="page">Mentions légales</span>
+        </nav>
+
+        <h1>Mentions légales</h1>
+        <p class="legal-updated">Dernière mise à jour : 1er janvier 2026</p>
+
+        <section aria-labelledby="editeur">
+          <h2 id="editeur">1. Éditeur du site</h2>
+          <p>
+            Le présent site <strong>lenvoldupapillonbleu.fr</strong> est édité
+            par :
+          </p>
+          <ul>
+            <li><strong>Nom commercial :</strong> L'Envol du Papillon Bleu</li>
+            <li>
+              <strong>Activité :</strong> Thanadoula – accompagnement, soutien
+              émotionnel et administratif sur la fin de vie, face à la mort et
+              sur le chemin du deuil
+            </li>
+            <li>
+              <strong>Responsable de la publication :</strong> Emmanuelle Fauvel
+            </li>
+            <li>
+              <strong>Adresse du siège :</strong> 20 avenue Jean Rostand, 60000
+              Beauvais, France
+            </li>
+            <li>
+              <strong>Téléphone :</strong>
+              <a href="tel:+33667838679">06.67.83.86.79</a> (+33 6 67 83 86 79)
+            </li>
+            <li>
+              <strong>E-mail :</strong>
+              <a href="mailto:envol.du.papillon.emmanuelle@gmail.com"
+                >envol.du.papillon.emmanuelle@gmail.com</a
+              >
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="cadre-juridique">
+          <h2 id="cadre-juridique">2. Cadre juridique de l'activité</h2>
+          <p>
+            L'activité est régie par les dispositions du
+            <strong>contrat CAPE</strong> (Loi n°2003-721 du 1er août 2003).
+          </p>
+          <p>La structure d'accompagnement est assurée par :</p>
+          <ul>
+            <li><strong>Raison sociale :</strong> C2ER</li>
+            <li>
+              <strong>Forme juridique :</strong> SARL au capital de 3 000 euros
+            </li>
+            <li><strong>Gérant :</strong> M. Sébastien DOTTIN</li>
+            <li>
+              <strong>Immatriculation :</strong> RCS Beauvais – SIRET 502 293
+              939 00059
+            </li>
+            <li>
+              <strong>Période de gestion C2ER :</strong> du 01/11/2025 au
+              31/03/2026
+            </li>
+          </ul>
+          <p class="legal-note">
+            <em>Note de conformité :</em> la mention « RSC » figurant sur le
+            flyer physique d'origine constitue une coquille matérielle et a été
+            normalisée en « RCS » (Registre du Commerce et des Sociétés) au sein
+            du présent socle numérique.
+          </p>
+        </section>
+
+        <section aria-labelledby="hebergement">
+          <h2 id="hebergement">3. Hébergement du site</h2>
+          <p>Le site est hébergé par :</p>
+          <ul>
+            <li>
+              <strong>Hébergeur :</strong> [À COMPLÉTER – nom de l'hébergeur]
+            </li>
+            <li><strong>Adresse :</strong> [À COMPLÉTER – adresse postale]</li>
+            <li><strong>Téléphone :</strong> [À COMPLÉTER]</li>
+            <li><strong>Site web :</strong> [À COMPLÉTER]</li>
+          </ul>
+          <p class="legal-note">
+            <em>Obligation légale (LCEN, art. 6-III) :</em> les coordonnées de
+            l'hébergeur doivent être renseignées avant la mise en ligne du site.
+          </p>
+        </section>
+
+        <section aria-labelledby="propriete">
+          <h2 id="propriete">4. Propriété intellectuelle</h2>
+          <p>
+            L'ensemble des éléments constituant ce site (textes, logos, visuels,
+            illustrations, graphismes, structure, code source) est la propriété
+            exclusive de
+            <strong>Emmanuelle Fauvel – L'Envol du Papillon Bleu</strong>, à
+            l'exception des éléments tiers utilisés avec autorisation.
+          </p>
+          <p>
+            Toute reproduction, représentation, modification, publication ou
+            adaptation de tout ou partie des éléments du site, quel que soit le
+            moyen ou le procédé utilisé, est interdite sans autorisation écrite
+            préalable, conformément aux articles L.122-4 et L.335-2 du Code de
+            la propriété intellectuelle.
+          </p>
+        </section>
+
+        <section aria-labelledby="responsabilite">
+          <h2 id="responsabilite">5. Limitation de responsabilité</h2>
+          <p>
+            Les informations diffusées sur ce site le sont à titre informatif et
+            sont régulièrement mises à jour. Elles ne constituent en aucun cas
+            un avis médical, juridique ou funéraire.
+          </p>
+          <p>
+            L'éditeur ne saurait être tenu responsable des dommages directs ou
+            indirects résultant de l'utilisation du site ou de l'impossibilité
+            d'y accéder.
+          </p>
+          <p>
+            Le site peut contenir des liens hypertextes vers des sites tiers.
+            L'éditeur n'exerce aucun contrôle sur ces sites et décline toute
+            responsabilité quant à leur contenu.
+          </p>
+        </section>
+
+        <section aria-labelledby="donnees">
+          <h2 id="donnees">6. Protection des données personnelles</h2>
+          <p>
+            Le traitement des données personnelles collectées via le formulaire
+            de contact est détaillé dans notre
+            <a href="politique-confidentialite.html"
+              >politique de confidentialité</a
+            >.
+          </p>
+          <p>
+            Conformément au RGPD, vous disposez d'un droit d'accès, de
+            rectification, d'effacement, de limitation, d'opposition et de
+            portabilité de vos données. Pour l'exercer, contactez :
+            <a href="mailto:envol.du.papillon.emmanuelle@gmail.com"
+              >envol.du.papillon.emmanuelle@gmail.com</a
+            >.
+          </p>
+          <p>
+            En cas de réclamation, vous pouvez saisir la CNIL :
+            <a
+              href="https://www.cnil.fr"
+              target="_blank"
+              rel="noopener noreferrer"
+              >www.cnil.fr</a
+            >
+            – 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07.
+          </p>
+        </section>
+
+        <section aria-labelledby="cookies">
+          <h2 id="cookies">7. Cookies</h2>
+          <p>
+            Le site
+            <strong
+              >n'utilise aucun cookie publicitaire ni traceur de mesure
+              d'audience</strong
+            >
+            soumis à consentement. Seuls des cookies strictement nécessaires au
+            fonctionnement du site peuvent être déposés, le cas échéant.
+          </p>
+          <p>
+            Pour plus d'informations, consultez la
+            <a href="politique-confidentialite.html#cookies"
+              >politique de confidentialité</a
+            >.
+          </p>
+        </section>
+
+        <section aria-labelledby="accessibilite">
+          <h2 id="accessibilite">8. Accessibilité numérique</h2>
+          <p>
+            Ce site a été conçu pour être accessible au plus grand nombre,
+            conformément aux recommandations
+            <strong>WCAG 2.1 niveau AA</strong> et au RGAA. Il est navigable au
+            clavier et compatible avec les lecteurs d'écran.
+          </p>
+          <p>
+            Si vous rencontrez une difficulté d'accessibilité, signalez-la à :
+            <a href="mailto:envol.du.papillon.emmanuelle@gmail.com"
+              >envol.du.papillon.emmanuelle@gmail.com</a
+            >.
+          </p>
+        </section>
+
+        <section aria-labelledby="droit">
+          <h2 id="droit">9. Droit applicable et juridiction</h2>
+          <p>
+            Les présentes mentions légales sont soumises au droit français. En
+            cas de litige, une solution amiable sera privilégiée avant toute
+            action judiciaire. À défaut, les tribunaux français seront seuls
+            compétents.
+          </p>
+        </section>
+
+        <p class="legal-back">
+          <a href="index.html">← Retour à l'accueil</a> ·
+          <a href="politique-confidentialite.html"
+            >Politique de confidentialité</a
+          >
+        </p>
+      </div>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>L'Envol du Papillon Bleu</h3>
+          <p>
+            Emmanuelle Fauvel – Thanadoula<br />20 avenue Jean Rostand, 60000
+            Beauvais
+          </p>
+          <p>
+            <a href="tel:+33667838679">06.67.83.86.79</a><br />
+            <a href="mailto:envol.du.papillon.emmanuelle@gmail.com"
+              >envol.du.papillon.emmanuelle@gmail.com</a
+            >
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Cadre légal</h3>
+          <p>
+            Activité régie par le contrat CAPE (Loi n°2003-721 du 1er août
+            2003).<br />
+            C2ER, SARL au capital de 3 000 € – RCS Beauvais – SIRET 502 293 939
+            00059.<br />
+            Gérant : M. Sébastien DOTTIN. Gestion C2ER du 01/11/2025 au
+            31/03/2026.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Informations</h3>
+          <p>
+            <a href="mentions-legales.html" aria-current="page"
+              >Mentions légales</a
+            >
+            ·
+            <a href="politique-confidentialite.html"
+              >Politique de confidentialité</a
+            >
+          </p>
+          <p class="copyright">
+            © 2026 L'Envol du Papillon Bleu – Tous droits réservés.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

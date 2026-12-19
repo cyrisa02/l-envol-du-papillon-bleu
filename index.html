@@ -1,0 +1,1588 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Thanadoula à Soissons (02) – L'Envol du Papillon Bleu | Emmanuelle Fauvel
+    </title>
+    <meta
+      name="description"
+      content="Thanadoula à Soissons (02) : accompagnement, soutien émotionnel et administratif sur la fin de vie, face à la mort et sur le chemin du deuil. Une présence qui fait la différence."
+    />
+    <meta name="theme-color" content="#6B2D3E" />
+    <link rel="canonical" href="https://lenvoldupapillonbleu.fr/" />
+
+    <style>
+      /* ===== DESIGN TOKENS ===== */
+      :root {
+        --color-primary: #6b2d3e;
+        --color-primary-light: #8a3f54;
+        --color-secondary: #7aa5d2;
+        --color-bg: #fdfbf7;
+        --color-bg-alt: #f6f2ea;
+        --color-text: #2c2c2c;
+        --color-text-soft: #4a4a4a;
+        --color-white: #fff;
+        --color-error: #a4262c;
+        --radius: 8px;
+        --shadow-primary: 0 4px 12px rgba(107, 45, 62, 0.15);
+        --shadow-card: 0 2px 8px rgba(44, 44, 44, 0.06);
+        --transition: all 0.3s ease;
+        --font-base: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        --font-title: Georgia, "Times New Roman", serif;
+        --container: 1140px;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: var(--font-base);
+        font-size: 1rem;
+        line-height: 1.6;
+        color: var(--color-text);
+        background: var(--color-bg);
+        -webkit-font-smoothing: antialiased;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+      a {
+        color: var(--color-primary);
+        text-decoration: underline;
+      }
+      a:hover {
+        color: var(--color-primary-light);
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-title);
+        color: var(--color-primary);
+        line-height: 1.25;
+      }
+      .container {
+        max-width: var(--container);
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      :focus-visible {
+        outline: 3px solid var(--color-secondary);
+        outline-offset: 2px;
+        border-radius: 4px;
+      }
+      .skip-link {
+        position: absolute;
+        left: -999px;
+        top: 0;
+        background: var(--color-primary);
+        color: #fff;
+        padding: 10px 16px;
+        z-index: 1000;
+        border-radius: 0 0 var(--radius) 0;
+      }
+      .skip-link:focus {
+        left: 0;
+      }
+
+      /* ===== BOUTONS ===== */
+      .btn {
+        display: inline-block;
+        padding: 14px 24px;
+        font-size: 1rem;
+        font-weight: 600;
+        border-radius: var(--radius);
+        text-align: center;
+        text-decoration: none;
+        cursor: pointer;
+        transition: var(--transition);
+        border: 2px solid transparent;
+        font-family: inherit;
+      }
+      .btn-primary {
+        background: var(--color-primary);
+        color: var(--color-bg);
+        box-shadow: var(--shadow-primary);
+      }
+      .btn-primary:hover {
+        background: var(--color-primary-light);
+        opacity: 0.95;
+        transform: translateY(-1px);
+        color: #fff;
+      }
+      .btn-secondary {
+        background: transparent;
+        border: 2px solid var(--color-secondary);
+        color: var(--color-primary);
+      }
+      .btn-secondary:hover {
+        background: rgba(122, 165, 210, 0.1);
+        color: var(--color-primary);
+      }
+
+      /* ===== HEADER ===== */
+      .site-header {
+        background: var(--color-bg);
+        border-bottom: 1px solid rgba(122, 165, 210, 0.35);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 20px;
+        gap: 16px;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+      }
+      .logo svg {
+        width: 48px;
+        height: 48px;
+        flex-shrink: 0;
+      }
+      .logo-text {
+        font-family: var(--font-title);
+        font-weight: 700;
+        color: var(--color-primary);
+        font-size: 1.05rem;
+      }
+      .header-tel {
+        font-weight: 600;
+        text-decoration: none;
+        color: var(--color-primary);
+        white-space: nowrap;
+      }
+      .header-tel:hover {
+        text-decoration: underline;
+      }
+
+      /* ===== HERO ===== */
+      .hero {
+        padding: 56px 0 64px;
+        background: linear-gradient(180deg, var(--color-bg) 0%, #f7f2ea 100%);
+      }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 40px;
+        align-items: center;
+      }
+      .hero-title {
+        font-size: clamp(2rem, 4vw, 3rem);
+        margin-bottom: 20px;
+      }
+      .hero-subtitle {
+        font-size: 1.1rem;
+        color: var(--color-text-soft);
+        margin-bottom: 16px;
+      }
+      .hero-strong {
+        font-family: var(--font-title);
+        font-style: italic;
+        font-size: 1.1rem;
+        color: var(--color-primary);
+        margin-bottom: 28px;
+      }
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-bottom: 20px;
+      }
+      .hero-badge {
+        font-size: 0.9rem;
+        color: var(--color-text-soft);
+      }
+      .hero-visual {
+        text-align: center;
+      }
+      .hero-visual svg {
+        max-width: 420px;
+        width: 100%;
+        height: auto;
+        margin: 0 auto;
+      }
+
+      /* ===== SECTIONS ===== */
+      section {
+        padding: 64px 0;
+      }
+      .section-title {
+        font-size: clamp(1.6rem, 3vw, 2.2rem);
+        text-align: center;
+        margin-bottom: 16px;
+      }
+      .section-intro {
+        text-align: center;
+        max-width: 720px;
+        margin: 0 auto 40px;
+        color: var(--color-text-soft);
+      }
+
+      /* ===== À PROPOS / PORTRAIT ===== */
+      .about {
+        background: var(--color-bg);
+      }
+      .about-grid {
+        display: grid;
+        grid-template-columns: 320px 1fr;
+        gap: 48px;
+        align-items: center;
+      }
+      .about-photo-wrap {
+        position: relative;
+        max-width: 320px;
+        margin: 0 auto;
+      }
+      .about-photo {
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        border-radius: 14px;
+        border: 3px solid var(--color-bg);
+        box-shadow: var(--shadow-primary);
+        background: var(--color-bg-alt);
+      }
+      .about-content h2 {
+        font-size: clamp(1.6rem, 3vw, 2.2rem);
+        margin-bottom: 16px;
+      }
+      .about-content p {
+        color: var(--color-text-soft);
+        margin-bottom: 16px;
+        font-size: 1.03rem;
+      }
+      .about-signature {
+        margin-top: 20px;
+        padding-top: 16px;
+        border-top: 1px solid rgba(122, 165, 210, 0.4);
+        font-family: var(--font-title);
+        color: var(--color-primary);
+        font-weight: 700;
+      }
+      .about-signature span {
+        display: block;
+        font-family: var(--font-base);
+        font-weight: 400;
+        font-size: 0.92rem;
+        color: var(--color-text-soft);
+        margin-top: 4px;
+      }
+
+      /* ===== TÉMOIGNAGES ===== */
+      .testimonials {
+        background: var(--color-bg-alt);
+      }
+      .testimonial-carousel {
+        position: relative;
+      }
+      .testimonial-track {
+        list-style: none;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+      .testimonial-card {
+        background: var(--color-bg);
+        border: 1px solid var(--color-secondary);
+        border-radius: var(--radius);
+        padding: 24px;
+        box-shadow: var(--shadow-card);
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .stars {
+        color: var(--color-primary);
+        font-size: 1.15rem;
+        letter-spacing: 2px;
+      }
+      .verbatim {
+        font-style: italic;
+        color: var(--color-primary);
+        font-weight: 600;
+        font-size: 1.02rem;
+      }
+      .testimonial-body {
+        color: var(--color-text-soft);
+        font-size: 0.97rem;
+      }
+      .testimonial-author {
+        margin-top: auto;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--color-primary);
+      }
+      .carousel-dots {
+        display: none;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 20px;
+      }
+      .carousel-dots button {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        border: 1px solid var(--color-primary);
+        background: transparent;
+        cursor: pointer;
+        padding: 0;
+      }
+      .carousel-dots button[aria-selected="true"] {
+        background: var(--color-primary);
+      }
+
+      .credibility {
+        margin-top: 48px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        padding-top: 32px;
+        border-top: 1px solid rgba(122, 165, 210, 0.4);
+      }
+      .credibility-item h3 {
+        font-size: 1.05rem;
+        margin-bottom: 8px;
+      }
+      .credibility-item p {
+        font-size: 0.92rem;
+        color: var(--color-text-soft);
+      }
+
+      /* ===== FAQ ===== */
+      .faq {
+        background: var(--color-bg);
+      }
+      .faq-item {
+        background: var(--color-bg-alt);
+        border: 1px solid rgba(122, 165, 210, 0.5);
+        border-radius: var(--radius);
+        margin-bottom: 12px;
+        overflow: hidden;
+      }
+      .faq-question {
+        cursor: pointer;
+        padding: 18px 20px;
+        font-weight: 600;
+        color: var(--color-primary);
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+      }
+      .faq-question::-webkit-details-marker {
+        display: none;
+      }
+      .faq-question::after {
+        content: "+";
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: var(--color-secondary);
+        transition: transform 0.3s ease;
+      }
+      details[open] .faq-question::after {
+        content: "−";
+      }
+      .faq-answer {
+        padding: 0 20px 18px;
+        color: var(--color-text-soft);
+        font-size: 0.97rem;
+      }
+      .faq-question:hover {
+        background: rgba(122, 165, 210, 0.08);
+      }
+
+      /* ===== CONTACT ===== */
+      .contact {
+        background: var(--color-bg-alt);
+      }
+      .contact-wrap {
+        max-width: 760px;
+      }
+      .contact-form {
+        background: #fff;
+        border: 1px solid rgba(122, 165, 210, 0.4);
+        border-radius: var(--radius);
+        padding: 32px;
+        box-shadow: var(--shadow-card);
+      }
+      .field {
+        margin-bottom: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .field label {
+        font-weight: 600;
+        color: var(--color-text);
+        font-size: 0.95rem;
+      }
+      .field input,
+      .field select,
+      .field textarea {
+        font-family: inherit;
+        font-size: 1rem;
+        padding: 12px 14px;
+        border: 1px solid #c9c2b6;
+        border-radius: var(--radius);
+        background: var(--color-bg);
+        color: var(--color-text);
+        transition: border-color 0.2s ease;
+      }
+      .field input:focus,
+      .field select:focus,
+      .field textarea:focus {
+        border-color: var(--color-secondary);
+      }
+      .field input[aria-invalid="true"],
+      .field select[aria-invalid="true"],
+      .field textarea[aria-invalid="true"] {
+        border-color: var(--color-error);
+      }
+      .field-consent {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .field-consent input {
+        margin-top: 4px;
+      }
+      .field-consent label {
+        font-weight: 400;
+        font-size: 0.9rem;
+      }
+      .form-legal {
+        font-size: 0.82rem;
+        color: var(--color-text-soft);
+        margin-bottom: 18px;
+      }
+      .honeypot {
+        display: none !important;
+      }
+      .error-region {
+        color: var(--color-error);
+        font-size: 0.9rem;
+        margin-bottom: 12px;
+        min-height: 1em;
+      }
+      .field-error {
+        color: var(--color-error);
+        font-size: 0.85rem;
+        margin-top: 4px;
+      }
+      #submit-btn {
+        width: 100%;
+      }
+      #submit-btn[disabled] {
+        opacity: 0.65;
+        cursor: not-allowed;
+      }
+      .success-block {
+        background: var(--color-bg);
+        border: 1px solid var(--color-secondary);
+        border-radius: var(--radius);
+        padding: 28px;
+        text-align: center;
+        color: var(--color-text);
+        font-size: 1.02rem;
+        line-height: 1.65;
+      }
+      .success-block a {
+        font-weight: 700;
+      }
+
+      /* ===== FOOTER ===== */
+      .site-footer {
+        background: var(--color-primary);
+        color: var(--color-bg);
+        padding: 48px 0 32px;
+        font-size: 0.9rem;
+      }
+      .footer-inner {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+      }
+      .footer-col h3 {
+        color: var(--color-bg);
+        font-size: 1.05rem;
+        margin-bottom: 12px;
+      }
+      .footer-col p {
+        margin-bottom: 8px;
+        color: #f2e9dd;
+      }
+      .footer-col a {
+        color: var(--color-bg);
+      }
+      .copyright {
+        margin-top: 16px;
+        font-size: 0.82rem;
+      }
+
+      /* ===== STICKY CTA MOBILE ===== */
+      .sticky-cta {
+        display: none;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 90;
+        background: var(--color-bg);
+        border-top: 1px solid rgba(122, 165, 210, 0.4);
+        padding: 10px 12px;
+        gap: 10px;
+        box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.06);
+      }
+      .sticky-btn {
+        flex: 1;
+        text-align: center;
+        padding: 12px 8px;
+        border-radius: var(--radius);
+        font-weight: 600;
+        text-decoration: none;
+        font-size: 0.92rem;
+      }
+      .sticky-btn-primary {
+        background: var(--color-primary);
+        color: #fff;
+      }
+      .sticky-btn-secondary {
+        background: transparent;
+        border: 2px solid var(--color-secondary);
+        color: var(--color-primary);
+      }
+
+      /* ===== RESPONSIVE ===== */
+      @media (max-width: 900px) {
+        .hero-grid {
+          grid-template-columns: 1fr;
+        }
+        .hero-visual {
+          order: -1;
+          max-width: 340px;
+          margin: 0 auto;
+        }
+        .about-grid {
+          grid-template-columns: 1fr;
+          gap: 32px;
+          text-align: center;
+        }
+        .testimonial-track {
+          grid-template-columns: 1fr;
+        }
+        .credibility {
+          grid-template-columns: 1fr;
+        }
+        .footer-inner {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (max-width: 768px) {
+        section {
+          padding: 48px 0;
+        }
+        .testimonial-track {
+          display: flex;
+          overflow-x: auto;
+          scroll-snap-type: x mandatory;
+          -webkit-overflow-scrolling: touch;
+          gap: 16px;
+          padding-bottom: 8px;
+        }
+        .testimonial-track::-webkit-scrollbar {
+          display: none;
+        }
+        .testimonial-card {
+          flex: 0 0 88%;
+          scroll-snap-align: center;
+        }
+        .carousel-dots {
+          display: flex;
+        }
+        .hero-actions {
+          flex-direction: column;
+        }
+        .hero-actions .btn {
+          width: 100%;
+        }
+        .header-tel span {
+          display: none;
+        }
+        .logo-text {
+          font-size: 0.95rem;
+        }
+        .contact-form {
+          padding: 22px;
+        }
+        .sticky-cta {
+          display: flex;
+        }
+        body {
+          padding-bottom: 72px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+          animation: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+
+    <!-- JSON-LD LocalBusiness + Review -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "LocalBusiness",
+            "@id": "https://lenvoldupapillonbleu.fr/#business",
+            "name": "L'Envol du Papillon Bleu - Emmanuelle Fauvel",
+            "image": "https://lenvoldupapillonbleu.fr/assets/img/logo-papillon-bleu.png",
+            "telephone": "+33667838679",
+            "email": "envol.du.papillon.emmanuelle@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "20 avenue Jean Rostand",
+              "addressLocality": "Beauvais",
+              "postalCode": "60000",
+              "addressCountry": "FR"
+            },
+            "areaServed": ["Soissons", "Aisne", "Hauts-de-France"],
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "5.0",
+              "reviewCount": "[DYNAMIC_REVIEW_COUNT]"
+            }
+          },
+          {
+            "@type": "Review",
+            "itemReviewed": {
+              "@id": "https://lenvoldupapillonbleu.fr/#business"
+            },
+            "author": { "@type": "Person", "name": "Famille M." },
+            "reviewRating": {
+              "@type": "Rating",
+              "ratingValue": "5",
+              "bestRating": "5"
+            },
+            "reviewBody": "Emmanuelle a su nous apporter une présence bienveillante et un soutien émotionnel précieux lors de la fin de vie de notre proche à Soissons. Son aide aux démarches administratives et son relais au chevet nous ont permis de traverser cette étape avec sérénité."
+          }
+        ]
+      }
+    </script>
+
+    <!-- JSON-LD FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quelle est la différence entre une Thanadoula et une entreprise de pompes funèbres ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La Thanadoula n'effectue pas de prestations logistiques ou de soins mortuaires réservés aux pompes funèbres. Son rôle est complémentaire : elle offre un soutien émotionnel, une écoute sans jugement, un relais au chevet et une présence bienveillante à chaque étape."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Comment bénéficier d'un accompagnement Thanadoula à Soissons et dans le département de l'Aisne ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Vous pouvez contacter directement Emmanuelle Fauvel par téléphone au 06.67.83.86.79 (+33667838679) ou par email à envol.du.papillon.emmanuelle@gmail.com. Les interventions se déroulent à Soissons (02) et dans les communes environnantes."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+    <!-- HEADER -->
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a
+          href="#"
+          class="logo"
+          aria-label="L'Envol du Papillon Bleu – Accueil"
+        >
+          <svg
+            viewBox="0 0 64 64"
+            role="img"
+            aria-label="Logo L'Envol du Papillon Bleu"
+          >
+            <circle
+              cx="32"
+              cy="32"
+              r="31"
+              fill="#FDFBF7"
+              stroke="#7AA5D2"
+              stroke-width="2"
+            />
+            <path
+              d="M32 46 C18 44 12 36 14 28 C16 20 26 18 32 24 C38 18 48 20 50 28 C52 36 46 44 32 46 Z"
+              fill="#7AA5D2"
+              opacity=".85"
+            />
+            <path
+              d="M32 46 C24 44 18 38 20 30 C22 24 28 24 32 28 C36 24 42 24 44 30 C46 38 40 44 32 46 Z"
+              fill="#6B2D3E"
+              opacity=".9"
+            />
+            <path
+              d="M32 24 L30 10 M32 24 L34 10"
+              stroke="#6B2D3E"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+            <circle cx="30" cy="10" r="1.5" fill="#6B2D3E" />
+            <circle cx="34" cy="10" r="1.5" fill="#6B2D3E" />
+          </svg>
+          <span class="logo-text">L'Envol du Papillon Bleu</span>
+        </a>
+        <a
+          class="header-tel"
+          href="tel:+33667838679"
+          aria-label="Appeler le 06 67 83 86 79"
+        >
+          <span aria-hidden="true">📞</span> +33 (0)6 67 83 86 79
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <h1 id="hero-title" class="hero-title">
+              Thanadoula : Une présence qui fait la différence
+            </h1>
+            <p class="hero-subtitle">
+              Présence dans le respect de votre rythme et de vos besoins. Écoute
+              de vos ressentis et de vos questions sans jugement, pour vous
+              accompagner dans les passages difficiles de la vie et traverser
+              les étapes avec sérénité, dignité et sens.
+            </p>
+            <p class="hero-strong">
+              « Parce que la fin de vie, la mort, le deuil, ne devraient pas se
+              vivre seul. »
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary" id="cta-primary"
+                >Solliciter une présence rassurante</a
+              >
+              <a
+                href="tel:+33667838679"
+                class="btn btn-secondary"
+                id="cta-secondary"
+                >Échanger de manière confidentielle</a
+              >
+            </div>
+            <p class="hero-badge">
+              <span aria-hidden="true">📍</span> Intervention à Soissons (02) et
+              ses environs · <span aria-hidden="true">🔒</span> Écoute
+              confidentielle sans jugement
+            </p>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <svg viewBox="0 0 520 520" role="presentation">
+              <defs>
+                <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+                  <stop offset="0%" stop-color="#7AA5D2" stop-opacity=".25" />
+                  <stop offset="100%" stop-color="#7AA5D2" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <circle cx="260" cy="220" r="200" fill="url(#glow)" />
+              <path
+                d="M110 380 C90 330 100 280 140 260 C150 300 160 320 180 330 C170 290 175 250 200 235 C205 275 215 300 235 315 C230 280 240 250 260 240 C260 285 270 310 290 320 C290 285 305 260 325 250 C320 295 330 320 350 330 C350 300 360 280 375 270 C380 305 370 345 350 375 Z"
+                fill="#F6E9DD"
+                stroke="#6B2D3E"
+                stroke-width="2.5"
+                stroke-linejoin="round"
+              />
+              <g transform="translate(260 180)">
+                <path
+                  d="M0 0 C-40 -50 -80 -40 -70 -5 C-65 15 -35 25 0 10 Z"
+                  fill="#7AA5D2"
+                  opacity=".9"
+                />
+                <path
+                  d="M0 0 C40 -50 80 -40 70 -5 C65 15 35 25 0 10 Z"
+                  fill="#7AA5D2"
+                  opacity=".9"
+                />
+                <path
+                  d="M0 8 C-25 20 -45 15 -40 -2 C-37 8 -20 12 0 4 Z"
+                  fill="#6B2D3E"
+                  opacity=".75"
+                />
+                <path
+                  d="M0 8 C25 20 45 15 40 -2 C37 8 20 12 0 4 Z"
+                  fill="#6B2D3E"
+                  opacity=".75"
+                />
+                <ellipse cx="0" cy="4" rx="3" ry="14" fill="#2C2C2C" />
+                <path
+                  d="M0 -8 L-6 -22 M0 -8 L6 -22"
+                  stroke="#2C2C2C"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- À PROPOS / QUI JE SUIS -->
+      <section class="about" id="a-propos" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-photo-wrap">
+            <!-- Remplacez le src par la photo validée par Emmanuelle -->
+            <img
+              src="assets/images/emmanuelle.png"
+              alt="Portrait d'Emmanuelle Fauvel, thanadoula à Soissons"
+              class="about-photo"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-content">
+            <h2 id="about-title">Qui je suis</h2>
+            <p>
+              Je suis <strong>Emmanuelle Fauvel</strong>, fondatrice de
+              <em>L'Envol du Papillon Bleu</em>. Mon rôle de thanadoula est
+              d'offrir un espace d'écoute sincère, de présence humaine et de
+              relais concret lorsque vous traversez la fin de vie d'un proche,
+              un décès ou le chemin du deuil.
+            </p>
+            <p>
+              Sans jamais me substituer aux équipes médicales ni aux pompes
+              funèbres, j'interviens à vos côtés à domicile ou en établissement
+              (hôpital, EHPAD) autour de Soissons. Mon objectif est simple :
+              vous alléger de la solitude et de la charge mentale pour vous
+              permettre de vivre ces instants à votre rythme, avec dignité et
+              apaisement.
+            </p>
+            <p class="about-signature">
+              Emmanuelle Fauvel
+              <span
+                >Accompagnatrice de fin de vie &amp; de deuil · Soissons
+                (02)</span
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TÉMOIGNAGES -->
+      <section
+        class="testimonials"
+        id="temoignages"
+        aria-labelledby="testimonials-title"
+      >
+        <div class="container">
+          <h2 id="testimonials-title" class="section-title">
+            Ils ont été accompagnés
+          </h2>
+          <p class="section-intro">
+            Des familles accompagnées à Soissons et dans l'Aisne témoignent de
+            la présence bienveillante d'Emmanuelle Fauvel.
+          </p>
+
+          <div
+            class="testimonial-carousel"
+            role="region"
+            aria-roledescription="carrousel"
+            aria-label="Témoignages"
+          >
+            <ul class="testimonial-track" id="testimonial-track">
+              <li class="testimonial-card">
+                <p class="stars" aria-label="Note : 5 sur 5">★★★★★</p>
+                <p class="verbatim">
+                  « Un soutien inestimable lors du relais au chevet et de l'aide
+                  aux formalités post-obsèques. »
+                </p>
+                <p class="testimonial-body">
+                  Emmanuelle a su nous apporter une présence bienveillante et un
+                  soutien émotionnel précieux lors de la fin de vie de notre
+                  proche. Sa douceur et son écoute sans jugement nous ont
+                  apaisés.
+                </p>
+                <p class="testimonial-author">
+                  — Sophie M., Accompagnement fin de vie d'un parent (Soissons,
+                  02)
+                </p>
+              </li>
+              <li class="testimonial-card">
+                <p class="stars" aria-label="Note : 5 sur 5">★★★★★</p>
+                <p class="verbatim">
+                  « Une écoute précieuse et un relais rassurant face à la mort.
+                  »
+                </p>
+                <p class="testimonial-body">
+                  [Témoignage à valider — remplacez ce contenu par un verbatim
+                  authentique collecté auprès d'une famille accompagnée.]
+                </p>
+                <p class="testimonial-author">
+                  — [Prénom N., qualité / localisation]
+                </p>
+              </li>
+              <li class="testimonial-card">
+                <p class="stars" aria-label="Note : 5 sur 5">★★★★★</p>
+                <p class="verbatim">
+                  « Des formalités post-obsèques déléguées avec bienveillance. »
+                </p>
+                <p class="testimonial-body">
+                  [Témoignage à valider — remplacez ce contenu par un verbatim
+                  authentique collecté auprès d'une famille accompagnée.]
+                </p>
+                <p class="testimonial-author">
+                  — [Prénom N., qualité / localisation]
+                </p>
+              </li>
+            </ul>
+            <div
+              class="carousel-dots"
+              id="carousel-dots"
+              role="tablist"
+              aria-label="Sélection du témoignage"
+            ></div>
+          </div>
+
+          <div class="credibility" aria-label="Éléments de crédibilité">
+            <div class="credibility-item">
+              <h3>Cadre légal</h3>
+              <p>
+                Activité régie par le contrat CAPE (Loi n°2003-721 du 1er août
+                2003) via C2ER, SARL au capital de 3 000 € – RCS Beauvais –
+                SIRET 502 293 939 00059.
+              </p>
+            </div>
+            <div class="credibility-item">
+              <h3>Ancrage territorial</h3>
+              <p>
+                Intervention sur Soissons (02) et son agglomération, à domicile
+                ou en établissement.
+              </p>
+            </div>
+            <div class="credibility-item">
+              <h3>Charte d'éthique</h3>
+              <p>
+                Écoute sans jugement, respect du rythme et des besoins de chaque
+                famille.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <h2 id="faq-title" class="section-title">Questions fréquentes</h2>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span
+                >Quelle est la différence entre une Thanadoula et une entreprise
+                de pompes funèbres ?</span
+              >
+            </summary>
+            <div class="faq-answer" role="region">
+              <p>
+                La Thanadoula n'effectue pas de prestations logistiques
+                mortuaires ni de soins de conservation réservés aux pompes
+                funèbres. Son rôle est complémentaire et axé sur l'humain : elle
+                offre un soutien émotionnel, une écoute de vos ressentis sans
+                jugement, un relais au chevet et une présence bienveillante à
+                chaque étape (fin de vie, décès, chemin du deuil). Elle
+                accompagne les proches et la personne en fin de vie dans le
+                respect strict de leur rythme et de leurs besoins.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span
+                >Comment se déroule l'aide aux démarches administratives et aux
+                formalités post-obsèques ?</span
+              >
+            </summary>
+            <div class="faq-answer" role="region">
+              <p>
+                L'aide administrative consiste à vous guider et vous soulager
+                dans la gestion des documents et démarches complexes, que ce
+                soit avant le décès (recueil des dernières volontés, ateliers
+                personnalisés) ou après les obsèques (aide aux formalités
+                post-obsèques, courriers de résiliation, conciergerie). Cet
+                accompagnement vise à vous libérer de la charge mentale pour
+                vous concentrer sur l'essentiel.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span
+                >Proposez-vous un accompagnement à domicile ou en établissement
+                sur les phases de fin de vie et de deuil ?</span
+              >
+            </summary>
+            <div class="faq-answer" role="region">
+              <p>
+                Oui, les interventions d'Emmanuelle Fauvel s'adaptent
+                entièrement à votre situation et au lieu de vie du proche. Elles
+                peuvent se dérouler à domicile, en établissement de santé
+                (hôpital, EHPAD) ou en structure d'hébergement sur Soissons et
+                ses environs. La prestation inclut la présence, l'écoute et le
+                relais au chevet là où le besoin se fait sentir.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span
+                >Comment sont structurés les ateliers personnalisés et les
+                services de soutien continu (veille téléphonique, conciergerie)
+                ?</span
+              >
+            </summary>
+            <div class="faq-answer" role="region">
+              <p>
+                Les ateliers personnalisés et la veille téléphonique permettent
+                de maintenir un lien continu, structuré et rassurant. La
+                conciergerie et le relais famille apportent une aide matérielle
+                et organisationnelle au quotidien (gestion de la présence au
+                chevet, organisation de la collation après obsèques, soutien
+                émotionnel continu durant le chemin du deuil).
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span
+                >Comment bénéficier d'un accompagnement Thanadoula à Soissons et
+                dans le département de l'Aisne ?</span
+              >
+            </summary>
+            <div class="faq-answer" role="region">
+              <p>
+                Vous pouvez contacter directement Emmanuelle Fauvel par
+                téléphone au 06.67.83.86.79 (+33667838679) ou par email à
+                envol.du.papillon.emmanuelle@gmail.com. Les déplacements
+                s'effectuent sur Soissons (02) et l'ensemble des communes
+                environnantes de l'Aisne.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span
+                >En quoi consiste la veille et le recueil des dernières volontés
+                pour les familles de la région de Soissons ?</span
+              >
+            </summary>
+            <div class="faq-answer" role="region">
+              <p>
+                Le recueil et la veille au respect des dernières volontés
+                constituent une démarche où Emmanuelle Fauvel échange avec la
+                personne ou ses proches pour formaliser précisément ses souhaits
+                concernant sa fin de vie et l'organisation de ses hommages. Elle
+                veille ensuite à ce que ces choix exprimés soient fidèlement
+                respectés dans la dignité.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span
+                >Comment coordonnez-vous l'hommage personnalisé lorsque la
+                famille habite loin de Soissons ?</span
+              >
+            </summary>
+            <div class="faq-answer" role="region">
+              <p>
+                Dans le cas d'une famille éloignée géographiquement, Emmanuelle
+                Fauvel assure une coordination dédiée sur place. Elle facilite
+                les échanges avec les proches distants, organise la conception
+                d'hommages personnalisés et prend en charge la préparation de la
+                collation après obsèques en restant l'interlocutrice privilégiée
+                à Soissons.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span
+                >Proposez-vous l'entretien de monument et la préparation
+                d'hommage anniversaire localement ?</span
+              >
+            </summary>
+            <div class="faq-answer" role="region">
+              <p>
+                Oui, dans le cadre du suivi sur le chemin du deuil, des services
+                d'entretien de monument funéraire ainsi que l'organisation et la
+                préparation d'hommages anniversaires sont proposés sur le
+                secteur de Soissons et ses alentours.
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-wrap">
+          <h2 id="contact-title" class="section-title">
+            Prendre contact en toute confidentialité
+          </h2>
+          <p class="section-intro">
+            Exprimez votre besoin à votre rythme. Une réponse bienveillante et
+            confidentielle vous sera apportée dans les plus brefs délais.
+          </p>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="field">
+              <label for="user_name">Votre nom et prénom *</label>
+              <input
+                type="text"
+                id="user_name"
+                name="name"
+                autocomplete="name"
+                placeholder="ex. Marie Dupont"
+                required
+                aria-required="true"
+              />
+            </div>
+            <div class="field">
+              <label for="user_tel">Numéro de téléphone *</label>
+              <input
+                type="tel"
+                id="user_tel"
+                name="tel"
+                autocomplete="tel"
+                placeholder="ex. 06 00 00 00 00 (pour vous rappeler en toute discrétion)"
+                required
+                aria-required="true"
+              />
+            </div>
+            <div class="field">
+              <label for="user_email">Adresse e-mail *</label>
+              <input
+                type="email"
+                id="user_email"
+                name="email"
+                autocomplete="email"
+                placeholder="ex. adresse@exemple.fr"
+                required
+                aria-required="true"
+              />
+            </div>
+            <div class="field">
+              <label for="user_service">Quel est votre besoin actuel ? *</label>
+              <select
+                id="user_service"
+                name="service"
+                required
+                aria-required="true"
+              >
+                <option value="">Sélectionnez l'accompagnement souhaité</option>
+                <option value="fin-de-vie">
+                  Sur la fin de vie (soutien émotionnel, aide administrative,
+                  relais au chevet, veille téléphonique…)
+                </option>
+                <option value="face-a-la-mort">
+                  Face à la mort (présence et écoute, respect des volontés,
+                  hommages personnalisés…)
+                </option>
+                <option value="deuil">
+                  Chemin du deuil (formalités post-obsèques, conciergerie,
+                  entretien de monument…)
+                </option>
+                <option value="ateliers">
+                  Ateliers personnalisés et recueil des volontés
+                </option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="user_message">Votre message ou vos questions</label>
+              <textarea
+                id="user_message"
+                name="message"
+                rows="5"
+                placeholder="Exprimez librement vos besoins ou vos interrogations, à votre rythme…"
+              ></textarea>
+            </div>
+
+            <input
+              type="text"
+              name="b_honeypot"
+              tabindex="-1"
+              autocomplete="off"
+              aria-hidden="true"
+              class="honeypot"
+            />
+
+            <div class="field field-consent">
+              <input
+                type="checkbox"
+                id="user_consent"
+                name="consent"
+                required
+                aria-required="true"
+              />
+              <label for="user_consent"
+                >J'accepte que mes informations soient utilisées pour me
+                recontacter dans le cadre de ma demande. *</label
+              >
+            </div>
+
+            <p class="form-legal">
+              Les données transmises sont strictement confidentielles et ne sont
+              utilisées que pour répondre à votre demande. Voir la
+              <a href="politique-confidentialite.html"
+                >politique de confidentialité</a
+              >.
+            </p>
+
+            <div
+              id="err-message"
+              aria-live="polite"
+              role="status"
+              class="error-region"
+            ></div>
+
+            <button type="submit" id="submit-btn" class="btn btn-primary">
+              Envoyer ma demande en toute confidentialité
+            </button>
+          </form>
+
+          <div id="success-block" class="success-block" hidden>
+            <p>
+              Votre message a bien été transmis à Emmanuelle Fauvel. Soyez
+              assuré(e) qu'une réponse bienveillante et confidentielle vous sera
+              apportée dans les plus brefs délais. Si votre situation nécessite
+              une présence ou une écoute immédiate, n'hésitez pas à appeler
+              directement le <a href="tel:+33667838679">06.67.83.86.79</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>L'Envol du Papillon Bleu</h3>
+          <p>
+            Emmanuelle Fauvel – Thanadoula<br />Intervention à Soissons (02) et
+            ses environs
+          </p>
+          <p>
+            <a href="tel:+33667838679">06.67.83.86.79</a><br /><a
+              href="mailto:envol.du.papillon.emmanuelle@gmail.com"
+              >envol.du.papillon.emmanuelle@gmail.com</a
+            >
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Cadre légal</h3>
+          <p>
+            Activité régie par le contrat CAPE (Loi n°2003-721 du 1er août
+            2003).<br />C2ER, SARL au capital de 3 000 € – RCS Beauvais – SIRET
+            502 293 939 00059.<br />20 avenue Jean Rostand, 60000 Beauvais.<br />Gérant
+            : M. Sébastien DOTTIN. Gestion C2ER du 01/11/2025 au 31/03/2026.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Informations</h3>
+          <p>
+            <a href="mentions-legales.html">Mentions légales</a> ·
+            <a href="politique-confidentialite.html"
+              >Politique de confidentialité</a
+            >
+          </p>
+          <p>
+            <a href="recommandations.html">Recommandations d'amélioration</a>
+          </p>
+          <p class="copyright">
+            © 2026 L'Envol du Papillon Bleu – Tous droits réservés.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- STICKY CTA MOBILE -->
+    <div class="sticky-cta" aria-label="Actions rapides">
+      <a
+        href="tel:+33667838679"
+        class="sticky-btn sticky-btn-secondary"
+        aria-label="Appeler maintenant"
+        >📞 Appeler</a
+      >
+      <a
+        href="#contact"
+        class="sticky-btn sticky-btn-primary"
+        aria-label="Solliciter une présence rassurante"
+        >Solliciter une présence</a
+      >
+    </div>
+
+    <script>
+      (function () {
+        "use strict";
+        const FORM_ENDPOINT = "https://formspree.io/f/REMPLACEZ_PAR_VOTRE_ID";
+
+        /* Smooth scroll + focus */
+        const ctaPrimary = document.getElementById("cta-primary");
+        if (ctaPrimary) {
+          ctaPrimary.addEventListener("click", function (e) {
+            const target = document.querySelector("#contact");
+            if (!target) return;
+            e.preventDefault();
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+            const firstField = document.getElementById("user_name");
+            if (firstField)
+              setTimeout(function () {
+                firstField.focus({ preventScroll: true });
+              }, 500);
+          });
+        }
+
+        /* Carrousel témoignages */
+        const track = document.getElementById("testimonial-track");
+        const dotsContainer = document.getElementById("carousel-dots");
+        if (track && dotsContainer) {
+          const cards = Array.from(track.children);
+          const isMobile = function () {
+            return window.matchMedia("(max-width: 768px)").matches;
+          };
+          function buildDots() {
+            dotsContainer.innerHTML = "";
+            if (!isMobile()) return;
+            cards.forEach(function (card, i) {
+              const btn = document.createElement("button");
+              btn.type = "button";
+              btn.setAttribute("role", "tab");
+              btn.setAttribute(
+                "aria-label",
+                "Témoignage " + (i + 1) + " sur " + cards.length,
+              );
+              btn.setAttribute("aria-selected", i === 0 ? "true" : "false");
+              btn.addEventListener("click", function () {
+                card.scrollIntoView({
+                  behavior: "smooth",
+                  inline: "center",
+                  block: "nearest",
+                });
+              });
+              dotsContainer.appendChild(btn);
+            });
+          }
+          function updateDots() {
+            if (!isMobile()) return;
+            const index = Math.round(track.scrollLeft / track.clientWidth);
+            Array.from(dotsContainer.children).forEach(function (dot, i) {
+              dot.setAttribute("aria-selected", i === index ? "true" : "false");
+            });
+          }
+          track.addEventListener("scroll", updateDots, { passive: true });
+          window.addEventListener("resize", buildDots);
+          track.setAttribute("tabindex", "0");
+          track.setAttribute("role", "region");
+          track.setAttribute(
+            "aria-label",
+            "Carrousel de témoignages – utilisez les flèches gauche et droite",
+          );
+          track.addEventListener("keydown", function (e) {
+            if (!isMobile()) return;
+            if (e.key === "ArrowRight")
+              track.scrollBy({ left: track.clientWidth, behavior: "smooth" });
+            else if (e.key === "ArrowLeft")
+              track.scrollBy({ left: -track.clientWidth, behavior: "smooth" });
+          });
+          buildDots();
+        }
+
+        /* Formulaire */
+        const form = document.getElementById("contact-form");
+        const errRegion = document.getElementById("err-message");
+        const successBlock = document.getElementById("success-block");
+        const submitBtn = document.getElementById("submit-btn");
+        if (!form) return;
+
+        const fields = {
+          name: document.getElementById("user_name"),
+          tel: document.getElementById("user_tel"),
+          email: document.getElementById("user_email"),
+          service: document.getElementById("user_service"),
+          consent: document.getElementById("user_consent"),
+        };
+        const rules = {
+          name: function (v) {
+            return (
+              v.trim().length >= 2 || "Merci d’indiquer votre nom et prénom."
+            );
+          },
+          tel: function (v) {
+            return (
+              /^(\+?33|0)[1-9](\s?\d{2}){4}$/.test(v.replace(/[\s.\-]/g, "")) ||
+              "Merci d’indiquer un numéro de téléphone valide."
+            );
+          },
+          email: function (v) {
+            return (
+              /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ||
+              "Merci d’indiquer une adresse e-mail valide."
+            );
+          },
+          service: function (v) {
+            return v !== "" || "Merci de sélectionner votre besoin principal.";
+          },
+          consent: function (v) {
+            return (
+              v === true ||
+              "Merci d’accepter l’utilisation de vos informations."
+            );
+          },
+        };
+
+        function setFieldError(field, message) {
+          const old = field.parentElement.querySelector(".field-error");
+          if (old) old.remove();
+          if (message) {
+            field.setAttribute("aria-invalid", "true");
+            const errEl = document.createElement("p");
+            errEl.className = "field-error";
+            errEl.id = "err-" + field.id;
+            errEl.textContent = message;
+            field.setAttribute("aria-describedby", errEl.id);
+            field.parentElement.appendChild(errEl);
+          } else {
+            field.removeAttribute("aria-invalid");
+            field.removeAttribute("aria-describedby");
+          }
+        }
+
+        function validateField(key) {
+          const field = fields[key];
+          if (!rules[key]) return true;
+          const value = field.type === "checkbox" ? field.checked : field.value;
+          const result = rules[key](value);
+          if (result === true) {
+            setFieldError(field, null);
+            return true;
+          }
+          setFieldError(field, result);
+          return false;
+        }
+
+        Object.keys(rules).forEach(function (key) {
+          const field = fields[key];
+          field.addEventListener("blur", function () {
+            validateField(key);
+          });
+          field.addEventListener("change", function () {
+            if (field.getAttribute("aria-invalid") === "true")
+              validateField(key);
+          });
+        });
+
+        form.addEventListener("submit", async function (e) {
+          e.preventDefault();
+          errRegion.textContent = "";
+          const honeypot = form.querySelector('[name="b_honeypot"]');
+          if (honeypot && honeypot.value.trim() !== "") return;
+
+          let valid = true;
+          Object.keys(rules).forEach(function (key) {
+            if (!validateField(key)) valid = false;
+          });
+          if (!valid) {
+            errRegion.textContent =
+              "Merci de corriger les champs indiqués avant l’envoi.";
+            const firstInvalid = form.querySelector('[aria-invalid="true"]');
+            if (firstInvalid) firstInvalid.focus();
+            return;
+          }
+
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Transmission en cours…";
+
+          const formData = new FormData(form);
+          formData.delete("b_honeypot");
+
+          try {
+            const response = await fetch(FORM_ENDPOINT, {
+              method: "POST",
+              body: formData,
+              headers: { Accept: "application/json" },
+            });
+            if (!response.ok) throw new Error("Erreur serveur");
+            form.style.transition = "opacity .4s ease";
+            form.style.opacity = "0";
+            setTimeout(function () {
+              form.hidden = true;
+              successBlock.hidden = false;
+              successBlock.scrollIntoView({
+                behavior: "smooth",
+                block: "center",
+              });
+            }, 400);
+          } catch (error) {
+            errRegion.innerHTML =
+              'Une difficulté technique est survenue. Merci de réessayer dans un instant, ou de nous contacter directement par téléphone au <a href="tel:+33667838679">06.67.83.86.79</a> ou par e-mail à <a href="mailto:envol.du.papillon.emmanuelle@gmail.com">envol.du.papillon.emmanuelle@gmail.com</a>.';
+            submitBtn.disabled = false;
+            submitBtn.textContent =
+              "Envoyer ma demande en toute confidentialité";
+          }
+        });
+
+        /* FAQ aria-expanded */
+        document.querySelectorAll(".faq-item").forEach(function (details) {
+          const summary = details.querySelector(".faq-question");
+          if (!summary) return;
+          summary.setAttribute(
+            "aria-expanded",
+            details.open ? "true" : "false",
+          );
+          details.addEventListener("toggle", function () {
+            summary.setAttribute(
+              "aria-expanded",
+              details.open ? "true" : "false",
+            );
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

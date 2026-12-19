@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recommandations d'amélioration – L'Envol du Papillon Bleu</title>
+    <meta
+      name="description"
+      content="Feuille de route et recommandations d'amélioration pour la landing page L'Envol du Papillon Bleu (Thanadoula à Beauvais)."
+    />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#6B2D3E" />
+    <style>
+      :root {
+        --color-primary: #6b2d3e;
+        --color-primary-light: #8a3f54;
+        --color-secondary: #7aa5d2;
+        --color-bg: #fdfbf7;
+        --color-bg-alt: #f6f2ea;
+        --color-text: #2c2c2c;
+        --color-text-soft: #4a4a4a;
+        --color-success: #2e7d5b;
+        --color-warn: #b26a00;
+        --color-error: #a4262c;
+        --radius: 8px;
+        --shadow-card: 0 2px 8px rgba(44, 44, 44, 0.06);
+        --font-base: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        --font-title: Georgia, "Times New Roman", serif;
+        --container: 1140px;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: var(--font-base);
+        font-size: 1rem;
+        line-height: 1.6;
+        color: var(--color-text);
+        background: var(--color-bg);
+        -webkit-font-smoothing: antialiased;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+      a {
+        color: var(--color-primary);
+        text-decoration: underline;
+      }
+      a:hover {
+        color: var(--color-primary-light);
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-title);
+        color: var(--color-primary);
+        line-height: 1.25;
+      }
+      .container {
+        max-width: var(--container);
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      :focus-visible {
+        outline: 3px solid var(--color-secondary);
+        outline-offset: 2px;
+        border-radius: 4px;
+      }
+      .skip-link {
+        position: absolute;
+        left: -999px;
+        top: 0;
+        background: var(--color-primary);
+        color: #fff;
+        padding: 10px 16px;
+        z-index: 1000;
+        border-radius: 0 0 var(--radius) 0;
+      }
+      .skip-link:focus {
+        left: 0;
+      }
+
+      /* HEADER */
+      .site-header {
+        background: var(--color-bg);
+        border-bottom: 1px solid rgba(122, 165, 210, 0.35);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 20px;
+        gap: 16px;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+      }
+      .logo svg {
+        width: 48px;
+        height: 48px;
+        flex-shrink: 0;
+      }
+      .logo-text {
+        font-family: var(--font-title);
+        font-weight: 700;
+        color: var(--color-primary);
+        font-size: 1.05rem;
+      }
+      .header-tel {
+        font-weight: 600;
+        text-decoration: none;
+        color: var(--color-primary);
+        white-space: nowrap;
+      }
+      .header-tel:hover {
+        text-decoration: underline;
+      }
+
+      /* PAGE */
+      .rec-page {
+        padding: 48px 0 64px;
+        background: var(--color-bg);
+      }
+      .rec-container {
+        max-width: 980px;
+      }
+      .breadcrumb {
+        font-size: 0.9rem;
+        color: var(--color-text-soft);
+        margin-bottom: 24px;
+      }
+      .breadcrumb a {
+        color: var(--color-primary);
+      }
+      .rec-page h1 {
+        font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+        margin-bottom: 8px;
+      }
+      .rec-updated {
+        font-size: 0.88rem;
+        color: var(--color-text-soft);
+        margin-bottom: 32px;
+        font-style: italic;
+      }
+      .rec-page section {
+        padding: 0 0 36px;
+      }
+      .rec-page h2 {
+        font-size: 1.3rem;
+        margin-bottom: 14px;
+        padding-bottom: 6px;
+        border-bottom: 1px solid rgba(122, 165, 210, 0.4);
+      }
+      .rec-page p {
+        margin-bottom: 12px;
+      }
+      .rec-page ul {
+        margin: 0 0 16px 1.2em;
+      }
+      .rec-page li {
+        margin-bottom: 8px;
+      }
+
+      /* Tableau de bord */
+      .dashboard {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        margin-bottom: 32px;
+      }
+      .kpi {
+        background: #fff;
+        border: 1px solid rgba(122, 165, 210, 0.4);
+        border-radius: var(--radius);
+        padding: 16px;
+        text-align: center;
+        box-shadow: var(--shadow-card);
+      }
+      .kpi-value {
+        font-family: var(--font-title);
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--color-primary);
+      }
+      .kpi-label {
+        font-size: 0.82rem;
+        color: var(--color-text-soft);
+        margin-top: 4px;
+      }
+
+      /* Tableaux */
+      .rec-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 12px 0 20px;
+        font-size: 0.94rem;
+      }
+      .rec-table th,
+      .rec-table td {
+        border: 1px solid rgba(122, 165, 210, 0.4);
+        padding: 10px 12px;
+        text-align: left;
+        vertical-align: top;
+      }
+      .rec-table thead th {
+        background: var(--color-primary);
+        color: var(--color-bg);
+        font-weight: 600;
+      }
+      .rec-table tbody tr:nth-child(even) {
+        background: rgba(122, 165, 210, 0.06);
+      }
+
+      /* Badges priorité */
+      .badge {
+        display: inline-block;
+        padding: 2px 8px;
+        border-radius: 999px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .badge-p1 {
+        background: #fde8e8;
+        color: var(--color-error);
+      }
+      .badge-p2 {
+        background: #fff4d6;
+        color: var(--color-warn);
+      }
+      .badge-p3 {
+        background: #e3f4ea;
+        color: var(--color-success);
+      }
+
+      /* Cartes */
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        margin-bottom: 20px;
+      }
+      .card {
+        background: #fff;
+        border: 1px solid rgba(122, 165, 210, 0.4);
+        border-radius: var(--radius);
+        padding: 20px;
+        box-shadow: var(--shadow-card);
+      }
+      .card h3 {
+        font-size: 1.05rem;
+        margin-bottom: 8px;
+      }
+      .card p {
+        font-size: 0.92rem;
+        color: var(--color-text-soft);
+        margin-bottom: 8px;
+      }
+
+      /* Notes / alertes */
+      .note {
+        font-size: 0.88rem;
+        color: var(--color-text-soft);
+        background: rgba(122, 165, 210, 0.08);
+        border-left: 3px solid var(--color-secondary);
+        padding: 10px 14px;
+        border-radius: 0 var(--radius) var(--radius) 0;
+        margin-bottom: 16px;
+      }
+      .note-warn {
+        background: #fff4d6;
+        border-left-color: var(--color-warn);
+      }
+      .note-ok {
+        background: #e3f4ea;
+        border-left-color: var(--color-success);
+      }
+
+      /* Code */
+      code {
+        font-family: Consolas, "Courier New", monospace;
+        font-size: 0.86rem;
+        background: rgba(44, 44, 44, 0.08);
+        padding: 2px 6px;
+        border-radius: 4px;
+      }
+      pre {
+        background: #2c2c2c;
+        color: #fdfbf7;
+        padding: 14px 16px;
+        border-radius: var(--radius);
+        overflow-x: auto;
+        font-size: 0.84rem;
+        margin-bottom: 16px;
+      }
+      pre code {
+        background: transparent;
+        color: inherit;
+        padding: 0;
+      }
+
+      /* Checklist */
+      .checklist {
+        list-style: none;
+        margin-left: 0;
+      }
+      .checklist li {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 8px 0;
+        border-bottom: 1px dashed rgba(122, 165, 210, 0.35);
+      }
+      .checklist li::before {
+        content: "☐";
+        font-size: 1.1rem;
+        color: var(--color-secondary);
+        flex-shrink: 0;
+      }
+      .checklist li.done::before {
+        content: "☑";
+        color: var(--color-success);
+      }
+
+      .rec-back {
+        margin-top: 40px;
+        padding-top: 24px;
+        border-top: 1px solid rgba(122, 165, 210, 0.4);
+        font-weight: 600;
+      }
+
+      /* FOOTER */
+      .site-footer {
+        background: var(--color-primary);
+        color: var(--color-bg);
+        padding: 48px 0 32px;
+        font-size: 0.9rem;
+      }
+      .footer-inner {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+      }
+      .footer-col h3 {
+        color: var(--color-bg);
+        font-size: 1.05rem;
+        margin-bottom: 12px;
+      }
+      .footer-col p {
+        margin-bottom: 8px;
+        color: #f2e9dd;
+      }
+      .footer-col a {
+        color: var(--color-bg);
+      }
+      .copyright {
+        margin-top: 16px;
+        font-size: 0.82rem;
+      }
+
+      @media (max-width: 900px) {
+        .footer-inner,
+        .cards {
+          grid-template-columns: 1fr;
+        }
+        .dashboard {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 768px) {
+        .header-tel span {
+          display: none;
+        }
+        .logo-text {
+          font-size: 0.95rem;
+        }
+        .rec-page {
+          padding: 32px 0 48px;
+        }
+        .dashboard {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+          animation: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a
+          href="index.html"
+          class="logo"
+          aria-label="L'Envol du Papillon Bleu – Accueil"
+        >
+          <svg
+            viewBox="0 0 64 64"
+            role="img"
+            aria-label="Logo L'Envol du Papillon Bleu"
+          >
+            <circle
+              cx="32"
+              cy="32"
+              r="31"
+              fill="#FDFBF7"
+              stroke="#7AA5D2"
+              stroke-width="2"
+            />
+            <path
+              d="M32 46 C18 44 12 36 14 28 C16 20 26 18 32 24 C38 18 48 20 50 28 C52 36 46 44 32 46 Z"
+              fill="#7AA5D2"
+              opacity=".85"
+            />
+            <path
+              d="M32 46 C24 44 18 38 20 30 C22 24 28 24 32 28 C36 24 42 24 44 30 C46 38 40 44 32 46 Z"
+              fill="#6B2D3E"
+              opacity=".9"
+            />
+            <path
+              d="M32 24 L30 10 M32 24 L34 10"
+              stroke="#6B2D3E"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+            <circle cx="30" cy="10" r="1.5" fill="#6B2D3E" />
+            <circle cx="34" cy="10" r="1.5" fill="#6B2D3E" />
+          </svg>
+          <span class="logo-text">L'Envol du Papillon Bleu</span>
+        </a>
+        <a
+          class="header-tel"
+          href="tel:+33667838679"
+          aria-label="Appeler le 06 67 83 86 79"
+        >
+          <span aria-hidden="true">📞</span> +33 (0)6 67 83 86 79
+        </a>
+      </div>
+    </header>
+
+    <main id="main" class="rec-page">
+      <div class="container rec-container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb">
+          <a href="index.html">Accueil</a> ›
+          <span aria-current="page">Recommandations d'amélioration</span>
+        </nav>
+
+        <h1>Recommandations d'amélioration</h1>
+        <p class="rec-updated">
+          Document interne – Dernière mise à jour : 1er janvier 2026
+        </p>
+
+        <div class="note note-warn">
+          <strong>Page non indexée</strong> (<code>noindex</code>) : destinée à
+          l'équipe projet et au client pour piloter la finalisation et les
+          évolutions. Elle ne doit pas être référencée sur les moteurs de
+          recherche.
+        </div>
+
+        <!-- TABLEAU DE BORD -->
+        <section aria-labelledby="dashboard-title">
+          <h2 id="dashboard-title">Tableau de bord</h2>
+          <div class="dashboard" role="list">
+            <div class="kpi" role="listitem">
+              <div class="kpi-value">3</div>
+              <div class="kpi-label">
+                Priorité P1 à traiter avant mise en ligne
+              </div>
+            </div>
+            <div class="kpi" role="listitem">
+              <div class="kpi-value">8</div>
+              <div class="kpi-label">Priorité P2 – optimisation</div>
+            </div>
+            <div class="kpi" role="listitem">
+              <div class="kpi-value">7</div>
+              <div class="kpi-label">Priorité P3 – évolutions</div>
+            </div>
+            <div class="kpi" role="listitem">
+              <div class="kpi-value">18</div>
+              <div class="kpi-label">Actions au total</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PRIORITÉ P1 -->
+        <section aria-labelledby="p1">
+          <h2 id="p1">
+            1. Actions bloquantes avant mise en ligne
+            <span class="badge badge-p1">P1</span>
+          </h2>
+          <table class="rec-table">
+            <thead>
+              <tr>
+                <th scope="col">Action</th>
+                <th scope="col">Où</th>
+                <th scope="col">Pourquoi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Renseigner les coordonnées de l'hébergeur</td>
+                <td><code>mentions-legales.html</code> §3</td>
+                <td>Obligation légale (LCEN, art. 6-III)</td>
+              </tr>
+              <tr>
+                <td>Brancher l'endpoint du formulaire</td>
+                <td>
+                  <code>index.html</code> – constante <code>FORM_ENDPOINT</code>
+                </td>
+                <td>Sans cela, le formulaire ne transmet rien</td>
+              </tr>
+              <tr>
+                <td>Remplacer les placeholders JSON-LD</td>
+                <td>
+                  <code>index.html</code> –
+                  <code>[PRICE_RANGE_PLACEHOLDER]</code>,
+                  <code>[DYNAMIC_REVIEW_COUNT]</code>
+                </td>
+                <td>Éviter les erreurs de validation Google Rich Results</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- PRIORITÉ P2 -->
+        <section aria-labelledby="p2">
+          <h2 id="p2">
+            2. Optimisations recommandées <span class="badge badge-p2">P2</span>
+          </h2>
+
+          <div class="cards">
+            <div class="card">
+              <h3>📝 Contenus</h3>
+              <ul>
+                <li>
+                  Remplacer les 2 témoignages « à valider » par de vrais
+                  verbatims.
+                </li>
+                <li>
+                  Ajouter un visuel réel (photo d'Emmanuelle, lieu
+                  d'accompagnement) en plus du SVG.
+                </li>
+                <li>
+                  Rédiger 1 à 2 phrases de présentation d'Emmanuelle dans le
+                  Hero (humain + crédibilité).
+                </li>
+                <li>
+                  Envisager une version anglaise si des familles expatriées sont
+                  concernées.
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>🔍 SEO</h3>
+              <ul>
+                <li>
+                  Créer une fiche <strong>Google Business Profile</strong> pour
+                  « Thanadoula Beauvais ».
+                </li>
+                <li>
+                  Ajouter un <code>sitemap.xml</code> et un
+                  <code>robots.txt</code>.
+                </li>
+                <li>
+                  Compléter le JSON-LD <code>FAQPage</code> avec les 8 questions
+                  (pas seulement 2).
+                </li>
+                <li>
+                  Ajouter <code>og:image</code> en 1200×630 px et
+                  <code>twitter:card</code>.
+                </li>
+                <li>
+                  Surveiller les requêtes « thanadoula Beauvais », « fin de vie
+                  Oise ».
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>♿ Accessibilité (WCAG 2.1 AA)</h3>
+              <ul>
+                <li>
+                  Passer <strong>axe DevTools</strong> et
+                  <strong>Lighthouse</strong> : viser 0 erreur critique.
+                </li>
+                <li>
+                  Vérifier le contraste des liens dans le footer (fond
+                  bordeaux).
+                </li>
+                <li>
+                  Ajouter un <code>aria-label</code> sur chaque SVG décoratif.
+                </li>
+                <li>Tester au lecteur d'écran (NVDA / VoiceOver).</li>
+                <li>
+                  Vérifier la navigation clavier complète (Tab, Entrée, Échap).
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>⚡ Performance</h3>
+              <ul>
+                <li>Minifier CSS/JS en production (ou utiliser un bundler).</li>
+                <li>Compresser les images en WebP (logo, illustrations).</li>
+                <li>
+                  Ajouter <code>loading="lazy"</code> sur les images sous la
+                  ligne de flottaison.
+                </li>
+                <li>
+                  Héberger les polices en local ou utiliser
+                  <code>font-display: swap</code>.
+                </li>
+                <li>
+                  Activer le cache navigateur et la compression gzip/Brotli.
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>🔒 Sécurité &amp; RGPD</h3>
+              <ul>
+                <li>Activer HTTPS et HSTS.</li>
+                <li>
+                  Vérifier que le service d'email (Formspree/Brevo) est conforme
+                  RGPD.
+                </li>
+                <li>
+                  Mentionner les clauses contractuelles types si transfert hors
+                  UE.
+                </li>
+                <li>
+                  Prévoir une procédure de suppression des données sur demande.
+                </li>
+                <li>Journaliser les consentements (case cochée + date).</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>🎯 Conversion</h3>
+              <ul>
+                <li>Ajouter un lien WhatsApp en CTA secondaire (mobile).</li>
+                <li>Tester deux libellés de CTA principal (A/B).</li>
+                <li>
+                  Ajouter un rappel « Réponse sous 24–48 h » sous le formulaire.
+                </li>
+                <li>
+                  Proposer un formulaire court (nom + téléphone) pour les
+                  urgences.
+                </li>
+                <li>
+                  Mesurer les clics via Matomo (auto-hébergé, sans cookie).
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- PRIORITÉ P3 -->
+        <section aria-labelledby="p3">
+          <h2 id="p3">
+            3. Évolutions futures <span class="badge badge-p3">P3</span>
+          </h2>
+          <table class="rec-table">
+            <thead>
+              <tr>
+                <th scope="col">Évolution</th>
+                <th scope="col">Bénéfice</th>
+                <th scope="col">Effort</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Blog / conseils (deuil, démarches, rituels)</td>
+                <td>SEO longue traîne, expertise, confiance</td>
+                <td>Moyen</td>
+              </tr>
+              <tr>
+                <td>Prise de rendez-vous en ligne (Calendly, Cal.com)</td>
+                <td>Réduction de la friction</td>
+                <td>Faible</td>
+              </tr>
+              <tr>
+                <td>Paiement en ligne (acompte, forfait)</td>
+                <td>Professionnalisation</td>
+                <td>Moyen</td>
+              </tr>
+              <tr>
+                <td>Espace client sécurisé (suivi de dossier)</td>
+                <td>Continuité de l'accompagnement</td>
+                <td>Élevé</td>
+              </tr>
+              <tr>
+                <td>Newsletter (lettre d'information sur le deuil)</td>
+                <td>Fidélisation, autorité</td>
+                <td>Faible</td>
+              </tr>
+              <tr>
+                <td>Multilingue (EN)</td>
+                <td>Familles expatriées</td>
+                <td>Moyen</td>
+              </tr>
+              <tr>
+                <td>PWA (application web installable)</td>
+                <td>Accès hors-ligne aux ressources</td>
+                <td>Moyen</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- CHECKLIST -->
+        <section aria-labelledby="checklist-title">
+          <h2 id="checklist-title">4. Checklist avant mise en ligne</h2>
+          <ul class="checklist">
+            <li>Hébergeur renseigné dans les mentions légales</li>
+            <li>Endpoint du formulaire configuré et testé (envoi réel reçu)</li>
+            <li>Placeholders JSON-LD remplacés</li>
+            <li>2 témoignages authentiques intégrés</li>
+            <li>Logo et illustration finaux exportés (PNG/SVG)</li>
+            <li>Mentions légales et politique de confidentialité relues</li>
+            <li>Audit axe DevTools : 0 erreur critique</li>
+            <li>Audit Lighthouse : ≥ 90 en Performance, Accessibilité, SEO</li>
+            <li>
+              Test mobile (iOS + Android) : sticky CTA, carrousel, formulaire
+            </li>
+            <li>Test clavier complet : tous les éléments atteignables</li>
+            <li>Test lecteur d'écran (NVDA / VoiceOver)</li>
+            <li>HTTPS actif + redirection HTTP → HTTPS</li>
+            <li>
+              <code>sitemap.xml</code> et <code>robots.txt</code> en ligne
+            </li>
+            <li>Google Business Profile créé</li>
+            <li>
+              Google Search Console : propriété vérifiée et sitemap soumis
+            </li>
+            <li>Rich Results Test : LocalBusiness, FAQPage, Review valides</li>
+            <li>Sauvegarde complète du site</li>
+          </ul>
+        </section>
+
+        <!-- KPIs -->
+        <section aria-labelledby="kpi-title">
+          <h2 id="kpi-title">5. Indicateurs à suivre (post-lancement)</h2>
+          <table class="rec-table">
+            <thead>
+              <tr>
+                <th scope="col">Indicateur</th>
+                <th scope="col">Cible</th>
+                <th scope="col">Outil</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Taux de clic CTA principal</td>
+                <td>≥ 8 %</td>
+                <td>Matomo (auto-hébergé)</td>
+              </tr>
+              <tr>
+                <td>Taux de clic CTA secondaire (appel)</td>
+                <td>≥ 5 %</td>
+                <td>Matomo</td>
+              </tr>
+              <tr>
+                <td>Taux de soumission formulaire</td>
+                <td>≥ 3 % des visiteurs</td>
+                <td>Matomo + backend</td>
+              </tr>
+              <tr>
+                <td>Score Lighthouse mobile</td>
+                <td>≥ 90</td>
+                <td>PageSpeed Insights</td>
+              </tr>
+              <tr>
+                <td>Erreurs d'accessibilité</td>
+                <td>0 critique</td>
+                <td>axe DevTools</td>
+              </tr>
+              <tr>
+                <td>Positionnement « thanadoula Beauvais »</td>
+                <td>Top 3</td>
+                <td>Search Console</td>
+              </tr>
+              <tr>
+                <td>Nombre de demandes / mois</td>
+                <td>À définir</td>
+                <td>Backend formulaire</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- RESSOURCES -->
+        <section aria-labelledby="ressources-title">
+          <h2 id="ressources-title">6. Outils recommandés (gratuits)</h2>
+          <ul>
+            <li>
+              <strong>Audit accessibilité :</strong> axe DevTools (extension
+              navigateur), WAVE, Lighthouse.
+            </li>
+            <li>
+              <strong>Performance :</strong> PageSpeed Insights, WebPageTest.
+            </li>
+            <li>
+              <strong>SEO :</strong> Google Search Console, Rich Results Test,
+              Screaming Frog (version gratuite 500 URL).
+            </li>
+            <li><strong>RGPD :</strong> CNIL (fiches pratiques), DPO Tool.</li>
+            <li>
+              <strong>Formulaire :</strong> Formspree, Brevo, Web3Forms
+              (alternatives RGPD-friendly).
+            </li>
+            <li>
+              <strong>Mesure d'audience :</strong> Matomo auto-hébergé (sans
+              cookie, exempté de consentement).
+            </li>
+          </ul>
+        </section>
+
+        <p class="rec-back">
+          <a href="index.html">← Retour à l'accueil</a> ·
+          <a href="mentions-legales.html">Mentions légales</a> ·
+          <a href="politique-confidentialite.html"
+            >Politique de confidentialité</a
+          >
+        </p>
+      </div>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>L'Envol du Papillon Bleu</h3>
+          <p>
+            Emmanuelle Fauvel – Thanadoula<br />20 avenue Jean Rostand, 60000
+            Beauvais
+          </p>
+          <p>
+            <a href="tel:+33667838679">06.67.83.86.79</a><br />
+            <a href="mailto:envol.du.papillon.emmanuelle@gmail.com"
+              >envol.du.papillon.emmanuelle@gmail.com</a
+            >
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Cadre légal</h3>
+          <p>
+            Activité régie par le contrat CAPE (Loi n°2003-721 du 1er août
+            2003).<br />
+            C2ER, SARL au capital de 3 000 € – RCS Beauvais – SIRET 502 293 939
+            00059.<br />
+            Gérant : M. Sébastien DOTTIN. Gestion C2ER du 01/11/2025 au
+            31/03/2026.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Informations</h3>
+          <p>
+            <a href="mentions-legales.html">Mentions légales</a> ·
+            <a href="politique-confidentialite.html"
+              >Politique de confidentialité</a
+            >
+          </p>
+          <p class="copyright">
+            © 2026 L'Envol du Papillon Bleu – Tous droits réservés.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
